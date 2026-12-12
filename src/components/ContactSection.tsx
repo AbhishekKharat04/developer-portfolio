@@ -3,7 +3,7 @@ const socials = [
   { name: 'GitHub', url: 'https://github.com/AbhishekKharat04' },
   { name: 'Hugging Face', url: 'https://huggingface.co/AbhishekKharat11' },
   { name: 'Medium', url: 'https://medium.com/@abhikharat0424' },
-  { name: 'Resume', url: '/Abhishek_Kharat_Resume.pdf' },
+  { name: 'Resume', url: '/Abhishek%20Kharat%20resume.pdf' },
 ]
 
 export default function ContactSection() {
